@@ -4,6 +4,7 @@ import { auth } from "../../firebase.init";
 import { toast, ToastContainer } from "react-toastify";
 import { FaEye } from "react-icons/fa";
 import { FaEyeSlash } from "react-icons/fa";
+import { Link } from "react-router";
 
 const Register = () => {
   const [error, seterror] = useState("");
@@ -126,6 +127,9 @@ const Register = () => {
       </form>
 
       {error && <p className="text-red-600">{error}</p>}
+
+
+      <p>Already have an account? <Link to="/login">Login</Link></p>
 
       <ToastContainer />
     </div>

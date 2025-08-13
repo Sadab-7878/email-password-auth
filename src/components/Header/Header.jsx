@@ -13,9 +13,7 @@ const Header = () => {
       <li>
         <NavLink to={"/register"}>Register</NavLink>
       </li>
-      <li>
-        <NavLink to={"/register2"}>Register 2</NavLink>
-      </li>
+     
     </>
   );
   return (
